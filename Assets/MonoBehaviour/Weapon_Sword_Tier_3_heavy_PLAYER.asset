@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3375ced2d6f8c534297c4e992e14a2b9, type: 3}
+  m_Name: Weapon_Sword_Tier_3_heavy_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - heavy sword
+    Audio:
+    - {fileID: 11400000, guid: 4b8ca1044ad6abd40a726cadc3438386, type: 2}
+  _itemStatDescriptions:
+  - Text:
+    - 'Item Quality:'
+    - Tier 3 Sword
+    Audio:
+    - {fileID: 11400000, guid: 1acdc5282d41f8d4eb647e59d21fc6fb, type: 2}
+    - {fileID: 11400000, guid: 0d0b1d99116322d4192ebde4ff9ed945, type: 2}
+  - Text:
+    - 'crit chance bonus:'
+    - 30%
+    Audio:
+    - {fileID: 11400000, guid: 8d18672eb4115594680b86516804ad66, type: 2}
+    - {fileID: 11400000, guid: 75e3914dbd598ae44af5018f6a9e1aee, type: 2}
+  - Text:
+    - 'heavy attack crit chance bonus:'
+    - 55%
+    Audio:
+    - {fileID: 11400000, guid: 86e09e409e340874f8d52583023fe46f, type: 2}
+    - {fileID: 11400000, guid: 5a031926cc2109640b4b3de82abf0e01, type: 2}
+  - Text:
+    - 'crit damage multiplier:'
+    - 3
+    Audio:
+    - {fileID: 11400000, guid: c35465d8f258df24084207f367a4f925, type: 2}
+    - {fileID: 11400000, guid: 015262848d80eca46b2a66353d004b39, type: 2}
+  - Text:
+    - 'heavy attack crit damage multiplier:'
+    - 4
+    Audio:
+    - {fileID: 11400000, guid: 1614a716d55ea3649a604674cae35536, type: 2}
+    - {fileID: 11400000, guid: 86721bac1a31d9645a6f20e2d7606313, type: 2}
+  - Text:
+    - 'heavy attack guard break chance:'
+    - 50%
+    Audio:
+    - {fileID: 11400000, guid: 96d7c523eec31d04bbd98c06f4f0a570, type: 2}
+    - {fileID: 11400000, guid: 6539db7e078bead4289b7a50106a3cfd, type: 2}
+  - Text:
+    - 'attack speed:'
+    - slow
+    Audio:
+    - {fileID: 11400000, guid: 3d1e79135097a9b43a8db110127986f4, type: 2}
+    - {fileID: 11400000, guid: 34eae51096faf974dafc13d6fffcea99, type: 2}
+  - Text:
+    - 'endurance recovery:'
+    - slow
+    Audio:
+    - {fileID: 11400000, guid: 11f680a59ba900e42b7e93915d71fba3, type: 2}
+    - {fileID: 11400000, guid: 34eae51096faf974dafc13d6fffcea99, type: 2}
+  - Text:
+    - 'Coin Value:'
+    - 50 copper
+    Audio:
+    - {fileID: 11400000, guid: 6d0007a6c224d274db2cf08f98fffe6c, type: 2}
+    - {fileID: 11400000, guid: 87c42651e03405546ae495905fd60ce9, type: 2}
+  _cost: 50
+  baseDamage: 3
+  critMultiplier: 3
+  critChanceModifier: 0.3
+  guardBreakChance: 0.5
+  heavyBaseDamage: 3
+  heavyCritMultiplier: 4
+  heavyCritChanceModifier: 0.55
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 11400000, guid: 800f4fc519121b44f8a3ff1df2f7b9b4, type: 2}
+  fireWeaponImpact: {fileID: 0}
+  Category: 0
+  draw: {fileID: 11400000, guid: caed2d3d2a1a2234cb83ee67516d4e42, type: 2}
+  sheath: {fileID: 11400000, guid: 3cca0890e5cfdea49b0282122470c4a2, type: 2}
+  parry: {fileID: 11400000, guid: 8d2ba2be487b51845bc4128909fa8002, type: 2}
+  fireParry: {fileID: 11400000, guid: b8d191a0f60a77b46b79c5c4bbf94d4b, type: 2}
+  heavyCharged: {fileID: 11400000, guid: 32421069728cc3d44acef08ecbedd1e0, type: 2}
+  guardBroken: {fileID: 11400000, guid: 567a8295c1a3b5a40b53c6ca9c296bae, type: 2}
+  drops:
+  - {fileID: 11400000, guid: b3b9db25db24ea649a58c301677dae91, type: 2}
+  - {fileID: 11400000, guid: 287ed3b184257b346bd6d85b3d9a4ed0, type: 2}
+  - {fileID: 11400000, guid: 3cf758ce5178e1d4687f61b762f3e725, type: 2}
+  - {fileID: 11400000, guid: 01d82494d50b8d443aad341766df45c1, type: 2}
+  - {fileID: 11400000, guid: b3b9db25db24ea649a58c301677dae91, type: 2}
+  guardBrokeSpeedModifier: 0.9
+  staminaCost: 0.4
+  swingCooldown: 0
+  staminaThresholds:
+  - 0
+  - 0.5
+  - 0.7
+  - 1
+  swing:
+  - {fileID: 11400000, guid: ba284f6474e8b884c970417fdd730717, type: 2}
+  - {fileID: 11400000, guid: ba284f6474e8b884c970417fdd730717, type: 2}
+  - {fileID: 11400000, guid: b826373054eb660438b2ee856cd7baef, type: 2}
+  - {fileID: 11400000, guid: b826373054eb660438b2ee856cd7baef, type: 2}
+  swingDuration:
+  - 0.7
+  - 0.8
+  - 0.9
+  - 1

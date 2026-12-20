@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Leather
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 50
+  takeCriticalChance: 0.3
+  takeHeavyCriticalChance: 0.3
+  DamageReductions: 000000000000000000000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: 123f2bda5b3c3364ba2a0de926176d8b, type: 2}
+  - {fileID: 11400000, guid: 0fd0c7e3255bfcd43aeb356189f0bfcc, type: 2}
+  - {fileID: 11400000, guid: 4b4d5beba4367c04cb71c128ac47e212, type: 2}
+  - {fileID: 11400000, guid: 4b4d5beba4367c04cb71c128ac47e212, type: 2}
+  - {fileID: 11400000, guid: 123f2bda5b3c3364ba2a0de926176d8b, type: 2}
+  - {fileID: 11400000, guid: 123f2bda5b3c3364ba2a0de926176d8b, type: 2}
+  rangedImpact: {fileID: 11400000, guid: c5754ac36bc098b4c93310f10bf628d0, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  - {fileID: 11400000, guid: 2f914c29883c136449a91844acafcfb0, type: 2}
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 407d970861855a0489a08899712e7af8, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 742a5d02076225c48a981381a231011a, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 0482c690c59ee2b4989cbb3c9629e6a5, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 0482c690c59ee2b4989cbb3c9629e6a5, type: 2}
+  idle: {fileID: 11400000, guid: 5b2994bf33a11654fb334a235979c6ee, type: 2}
+  death: {fileID: 11400000, guid: 6d0a5539c14039c41bd2615975f4b408, type: 2}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 11400000, guid: 6d05f7d63cc5ba04da168e5f0a6268d7, type: 2}
+  WalkBase: {fileID: 11400000, guid: f12beda6f8a96b740b2115fee425aba6, type: 2}
+  RunBase: {fileID: 11400000, guid: 2feaafa98486f304f88087d0402e8337, type: 2}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 11400000, guid: ed1ab8614a675594d960f482e163b31e, type: 2}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91032ce05ad6e17a379fc0156196bf07, type: 3}
+  m_Name: Crow
+  m_EditorClassIdentifier:
+  _travelIntroExchanges:
+  - Flag: {fileID: 0}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: 862218b189a694e428b8843dbc2ad57b, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: a0e0a64049d70f44485f5c393c91cff6, type: 2}
+      soundSource: 4
+  _travelGateFlag: {fileID: 11400000, guid: 2dd8baa7c382dbb4da5a1d7960c392ef, type: 2}
+  _travelSuccess:
+  - soundEvent: {fileID: 11400000, guid: 5fc4ba19a5eeafd4f949a2679381734d, type: 2}
+    soundSource: 1
+  _travelFailExchanges:
+  - Flag: {fileID: 0}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: d4a4b9875ba21bc408aede9fd7bd84c1, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: 3187fb85950b0514ca9e391d2b554272, type: 2}
+      soundSource: 1
+  _hubSceneName: CH04_02_hub_mountain
+  _travelSceneName: CH04_04_path_choice

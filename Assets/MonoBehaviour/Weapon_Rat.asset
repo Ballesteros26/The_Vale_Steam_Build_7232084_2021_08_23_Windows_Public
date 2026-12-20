@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf59f23c43021de5ebd00cb0377b73, type: 3}
+  m_Name: Weapon_Rat
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  baseDamage: 0
+  critMultiplier: 0
+  critChanceModifier: 0
+  guardBreakChance: 0
+  heavyBaseDamage: 0
+  heavyCritMultiplier: 0
+  heavyCritChanceModifier: 0
+  heavyStaminaDrainRate: 0
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Category: 0
+  draw: {fileID: 0}
+  sheath: {fileID: 0}
+  parry: {fileID: 0}
+  fireParry: {fileID: 11400000, guid: 0a65bcf86864cd14484211cfedc40281, type: 2}
+  heavyCharged: {fileID: 0}
+  guardBroken: {fileID: 0}
+  drops:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  guardBrokeSpeedModifier: 0.9
+  _swingDurations:
+  - 0.5
+  - 0.5
+  - 1
+  _swingSounds:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _heavyAttacks: 010000

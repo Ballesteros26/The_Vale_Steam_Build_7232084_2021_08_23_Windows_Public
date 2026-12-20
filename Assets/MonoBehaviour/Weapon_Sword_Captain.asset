@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf59f23c43021de5ebd00cb0377b73, type: 3}
+  m_Name: Weapon_Sword_Captain
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  baseDamage: 3
+  critMultiplier: 2
+  critChanceModifier: 0.1
+  guardBreakChance: 0
+  heavyBaseDamage: 3
+  heavyCritMultiplier: 2
+  heavyCritChanceModifier: 0.4
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Category: 0
+  draw: {fileID: 11400000, guid: 92e1326ad558dda4e952f5064682af4d, type: 2}
+  sheath: {fileID: 11400000, guid: 773dfb4f995cabb448786ab0aaf4fec5, type: 2}
+  parry: {fileID: 11400000, guid: 5f9ffd42b07934343845cd9fd9f16981, type: 2}
+  fireParry: {fileID: 11400000, guid: 0a65bcf86864cd14484211cfedc40281, type: 2}
+  heavyCharged: {fileID: 0}
+  guardBroken: {fileID: 11400000, guid: 567a8295c1a3b5a40b53c6ca9c296bae, type: 2}
+  drops:
+  - {fileID: 11400000, guid: 0101c636023843b4bb949c0c7fe0132f, type: 2}
+  - {fileID: 11400000, guid: 7fe2662767313b44ca8b1f5b1ad084b5, type: 2}
+  - {fileID: 11400000, guid: d400ef0e90412424f80d7a85b47c3753, type: 2}
+  - {fileID: 11400000, guid: ac596dcd54b95034489889471a167485, type: 2}
+  - {fileID: 11400000, guid: 0101c636023843b4bb949c0c7fe0132f, type: 2}
+  guardBrokeSpeedModifier: 0.9
+  _swingDurations:
+  - 0.9
+  - 0.7
+  - 1
+  _swingSounds:
+  - {fileID: 11400000, guid: 8a49479738dc70d47b5e18100073dcc0, type: 2}
+  - {fileID: 11400000, guid: 497c5f0c4ba715f409c6112e31e9366f, type: 2}
+  - {fileID: 0}
+  _heavyAttacks: 010000

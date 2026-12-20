@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a629c750bf5da06513c1196ecf6c4c8, type: 3}
+  m_Name: Player_Movement
+  m_EditorClassIdentifier:
+  lightWalks:
+  - {fileID: 11400000, guid: 8c4dd050603230b4d923679fe22158cc, type: 2}
+  - {fileID: 11400000, guid: d6369763f34af9d4a967c6852227797d, type: 2}
+  - {fileID: 11400000, guid: 3db6af19fee60da4783cce02d41783f1, type: 2}
+  - {fileID: 11400000, guid: 35c8d8ddb8359624da385bf2d8ecf758, type: 2}
+  - {fileID: 11400000, guid: f29fbe2afaac4ed49a9ef0ae8fcfdacf, type: 2}
+  Walks:
+  - {fileID: 11400000, guid: 7a56fc232c85a114a9adb2adc7213e1b, type: 2}
+  - {fileID: 11400000, guid: c632329bdc747204dbb9349222aa669c, type: 2}
+  - {fileID: 11400000, guid: fc8b5960baaef5b46bde1583d02ebb15, type: 2}
+  - {fileID: 11400000, guid: 8e3816b2e3cd6c942ab1ae5188ea91ba, type: 2}
+  - {fileID: 11400000, guid: f74d17834640955419fe97b354ace65b, type: 2}
+  Runs:
+  - {fileID: 11400000, guid: 0cdaa51a7d46ec6499acab437b86fb3f, type: 2}
+  - {fileID: 11400000, guid: 788ad3a0570a9004d876d5aad8b5465b, type: 2}
+  - {fileID: 11400000, guid: 3cf758ce5178e1d4687f61b762f3e725, type: 2}
+  - {fileID: 11400000, guid: 01d82494d50b8d443aad341766df45c1, type: 2}
+  - {fileID: 11400000, guid: 9a11c8da4847ccb49a07c9c28ba009cb, type: 2}
+  Turns:
+  - {fileID: 11400000, guid: f7979574971e7ea4bb3e808d78474469, type: 2}
+  - {fileID: 11400000, guid: 140b263ff1c7fae46ac26c3bfcd0f284, type: 2}
+  - {fileID: 11400000, guid: 344540d6cbb4c6a4c8a744e1bd57d9ed, type: 2}
+  - {fileID: 11400000, guid: 7d6ca79737a8bee41a521575df20d880, type: 2}
+  - {fileID: 11400000, guid: d8f5b32205a9be54b877d5e7b2ed203e, type: 2}
+  Deaths:
+  - {fileID: 11400000, guid: 73279b5372489ee43925a7f7f9aab9cc, type: 2}
+  - {fileID: 11400000, guid: f240d4de30030f141b34ed72528999ea, type: 2}
+  - {fileID: 11400000, guid: ee4e89c7474551c46aa63f8c9098a92e, type: 2}
+  - {fileID: 11400000, guid: f65a943b2da4e6f49a93532c62992d17, type: 2}
+  - {fileID: 11400000, guid: e14f8e8c0bf3b784bbe9d51d8ca02b6e, type: 2}
+  HitWalls:
+  - {fileID: 11400000, guid: 6e1d6e77ae6275f41a9ce8b3f479ebe9, type: 2}
+  - {fileID: 11400000, guid: 6d2d815e82da58f4391f8d5cc96ef32d, type: 2}
+  - {fileID: 11400000, guid: bf4e8860a25dadf49bd6ad963b815d66, type: 2}
+  - {fileID: 11400000, guid: 017a68dee04d9674ca9df32d1dd87569, type: 2}

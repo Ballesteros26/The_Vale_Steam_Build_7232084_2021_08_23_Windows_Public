@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Cloth_training_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  takeCriticalChance: 0
+  takeHeavyCriticalChance: 0
+  DamageReductions: 000000000000000000000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: bd76a545edbc094478da3da90e726a69, type: 2}
+  - {fileID: 11400000, guid: bd76a545edbc094478da3da90e726a69, type: 2}
+  - {fileID: 11400000, guid: 389f2ffebcfbfe54da5c89f89a9bd2c6, type: 2}
+  - {fileID: 11400000, guid: 389f2ffebcfbfe54da5c89f89a9bd2c6, type: 2}
+  - {fileID: 11400000, guid: bd76a545edbc094478da3da90e726a69, type: 2}
+  - {fileID: 11400000, guid: bd76a545edbc094478da3da90e726a69, type: 2}
+  rangedImpact: {fileID: 11400000, guid: 15cbbe2486655e24a9ab8a10b74ebb00, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: 4d0e1ac34c5c266458d85b5bf8dcfcdd, type: 2}
+  - {fileID: 11400000, guid: 4409987b74e7a564492458fe0a4056f4, type: 2}
+  - {fileID: 11400000, guid: 4d0e1ac34c5c266458d85b5bf8dcfcdd, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 76cf8c3b2ef07c241bf8b6d0928c3433, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 21414df6195de5a4996203cbb4f2df5b, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 45d8fccd9bab38642892bd7f7f61233a, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 21414df6195de5a4996203cbb4f2df5b, type: 2}
+  idle: {fileID: 11400000, guid: 9151bfb70978b2a4abb5f1e61ab573c9, type: 2}
+  death: {fileID: 11400000, guid: 45d8fccd9bab38642892bd7f7f61233a, type: 2}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 11400000, guid: 77dcc4bec0a7dbd498c3e4cad0f0f4e7, type: 2}
+  WalkBase: {fileID: 11400000, guid: ae81cdd7c634cc14ba350020ebc74fb7, type: 2}
+  RunBase: {fileID: 11400000, guid: eda9da607b69afc4aaa27f7ad1b154c3, type: 2}
+  TurnBase: {fileID: 11400000, guid: 48ecc0a82d4db3a4a97da9ebab015162, type: 2}
+  Escape: {fileID: 0}

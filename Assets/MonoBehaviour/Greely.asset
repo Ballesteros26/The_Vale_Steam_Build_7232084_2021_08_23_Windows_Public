@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91032ce05ad6e17a379fc0156196bf07, type: 3}
+  m_Name: Greely
+  m_EditorClassIdentifier:
+  _travelIntroExchanges:
+  - Flag: {fileID: 11400000, guid: 72db0ab663f9c9b4ba28b8adebd62550, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: 75807a03543d41841ac04f6ce6e22398, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: 7a2c8095754fbdb4fa0fa982a377c304, type: 2}
+      soundSource: 4
+  - Flag: {fileID: 0}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: 75807a03543d41841ac04f6ce6e22398, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: 7f60daa87a731fa4c919a7ec39543d47, type: 2}
+      soundSource: 4
+  _travelGateFlag: {fileID: 11400000, guid: 6c5103452f5692b40aed48066f8e3c46, type: 2}
+  _travelSuccess:
+  - soundEvent: {fileID: 11400000, guid: 5fc4ba19a5eeafd4f949a2679381734d, type: 2}
+    soundSource: 1
+  _travelFailExchanges:
+  - Flag: {fileID: 11400000, guid: be0794c182520b04cad375b643e572c5, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: 371c27a58091c8e43a9c283d69e5abee, type: 2}
+      soundSource: 1
+  - Flag: {fileID: 11400000, guid: 37866e670afe70944a5a140ccea49590, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: 64cee1695236daf47a33d53a5685dd23, type: 2}
+      soundSource: 1
+  - Flag: {fileID: 0}
+    Exchange: []
+  _hubSceneName: CH05_02_hub_greely
+  _travelSceneName: CH05_04_path_choice

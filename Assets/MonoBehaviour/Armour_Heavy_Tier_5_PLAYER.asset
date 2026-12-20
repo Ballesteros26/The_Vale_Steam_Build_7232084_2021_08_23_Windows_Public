@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Heavy_Tier_5_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - quality plate armour
+    Audio:
+    - {fileID: 11400000, guid: 045cc96fca7dc2246b35496b918aa065, type: 2}
+  _itemStatDescriptions:
+  - Text:
+    - 'Item Quality:'
+    - Tier 5 heavy
+    Audio:
+    - {fileID: 11400000, guid: 1acdc5282d41f8d4eb647e59d21fc6fb, type: 2}
+    - {fileID: 11400000, guid: 2b879fe2788bb984eb3f42e434b1a2ce, type: 2}
+  - Text:
+    - 'take crit chance:'
+    - 5%
+    Audio:
+    - {fileID: 11400000, guid: 4a2e9f1f8cc0b2a47b7a99d39adb44d7, type: 2}
+    - {fileID: 11400000, guid: b12bbc9c6174b4548a2687b0fb2100a6, type: 2}
+  - Text:
+    - 'damage reduction vs blade:'
+    - 30%
+    Audio:
+    - {fileID: 11400000, guid: 811d5e212fa36a144a5bfb8e21548b89, type: 2}
+    - {fileID: 11400000, guid: 75e3914dbd598ae44af5018f6a9e1aee, type: 2}
+  - Text:
+    - 'damage reduction vs impact:'
+    - 30%
+    Audio:
+    - {fileID: 11400000, guid: e93383f59182bf242b4456e683605ef8, type: 2}
+    - {fileID: 11400000, guid: 75e3914dbd598ae44af5018f6a9e1aee, type: 2}
+  - Text:
+    - 'noise radius:'
+    - large
+    Audio:
+    - {fileID: 11400000, guid: e1d30aa9f486cc841a8a3062e75f213b, type: 2}
+    - {fileID: 11400000, guid: ae505b2ec9eee5f489b30915948df39d, type: 2}
+  - Text:
+    - 'attack speed reduction:'
+    - small
+    Audio:
+    - {fileID: 11400000, guid: 14d0b21e3963f0842b648e2f76d4a96d, type: 2}
+    - {fileID: 11400000, guid: f8448d7571a7aa541a653025eb9898be, type: 2}
+  - Text:
+    - 'attack stamina drain:'
+    - small
+    Audio:
+    - {fileID: 11400000, guid: b50929f176c84674f861a6e08617eb14, type: 2}
+    - {fileID: 11400000, guid: f8448d7571a7aa541a653025eb9898be, type: 2}
+  - Text:
+    - 'Coin Value:'
+    - 500
+    Audio:
+    - {fileID: 11400000, guid: 6d0007a6c224d274db2cf08f98fffe6c, type: 2}
+    - {fileID: 11400000, guid: 70ebb18b37beb144ea234058060c37e4, type: 2}
+  _cost: 500
+  takeCriticalChance: 0.05
+  takeHeavyCriticalChance: 0.05
+  DamageReductions: 010000000100000001000000
+  NoiseRadius: 3
+  staminaModifier: 1.1
+  swingDurationModifier: 1.1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: e66a77370a6b2c2438bcf78a41755889, type: 2}
+  - {fileID: 11400000, guid: e66a77370a6b2c2438bcf78a41755889, type: 2}
+  - {fileID: 11400000, guid: e8ab47358c0ef7f41b155e3a9f408957, type: 2}
+  - {fileID: 11400000, guid: e8ab47358c0ef7f41b155e3a9f408957, type: 2}
+  - {fileID: 11400000, guid: e66a77370a6b2c2438bcf78a41755889, type: 2}
+  - {fileID: 11400000, guid: e66a77370a6b2c2438bcf78a41755889, type: 2}
+  rangedImpact: {fileID: 11400000, guid: 2cb8c20cee1a0eb408e2821ddf2fbfa2, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: 4d0e1ac34c5c266458d85b5bf8dcfcdd, type: 2}
+  - {fileID: 11400000, guid: 4409987b74e7a564492458fe0a4056f4, type: 2}
+  - {fileID: 11400000, guid: 4d0e1ac34c5c266458d85b5bf8dcfcdd, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 76cf8c3b2ef07c241bf8b6d0928c3433, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 351f915dba961894d899a8d7b6f32c0f, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 0e164d7a7daab30479ae53a4bed9fa84, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 0e164d7a7daab30479ae53a4bed9fa84, type: 2}
+  idle: {fileID: 11400000, guid: fbfb4636ffe85434e8bf3d4f85f0d175, type: 2}
+  death: {fileID: 11400000, guid: f0e98429b78cb5248a5849f386ffe754, type: 2}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 11400000, guid: c58f6931ff6f72443b720d6deb6aeb24, type: 2}
+  WalkBase: {fileID: 11400000, guid: 06684c7f3d3011343817418920cbb965, type: 2}
+  RunBase: {fileID: 11400000, guid: b069631b492e57c48b5bf87540407fd6, type: 2}
+  TurnBase: {fileID: 11400000, guid: 93908d9932d0137438c50d5e7f717d4e, type: 2}
+  Escape: {fileID: 0}

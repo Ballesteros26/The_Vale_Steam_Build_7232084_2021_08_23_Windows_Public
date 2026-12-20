@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Cloth_Bandit_elite_flee
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  takeCriticalChance: 0.5
+  takeHeavyCriticalChance: 0.5
+  DamageReductions: 000000000000000000000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  - {fileID: 11400000, guid: 3f46bdc349b2f81469b5278151c22406, type: 2}
+  - {fileID: 11400000, guid: 3f46bdc349b2f81469b5278151c22406, type: 2}
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  rangedImpact: {fileID: 11400000, guid: c5754ac36bc098b4c93310f10bf628d0, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  - {fileID: 11400000, guid: 2f914c29883c136449a91844acafcfb0, type: 2}
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 407d970861855a0489a08899712e7af8, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 528a92d5c6e8e9c40b0bf2917dc6b59c, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 528a92d5c6e8e9c40b0bf2917dc6b59c, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 59ab75ad46216b14ab4958fbaf572661, type: 2}
+  idle: {fileID: 11400000, guid: 909c7c4456242de4f8e8d4c499b73f77, type: 2}
+  death: {fileID: 11400000, guid: ed1ab8614a675594d960f482e163b31e, type: 2}
+  changePosition: {fileID: 11400000, guid: e918cb4e36de4bf469844a5c2bce4cf5, type: 2}
+  lightWalkBase: {fileID: 0}
+  WalkBase: {fileID: 11400000, guid: 469d690a1138559499697eb0364dc4bc, type: 2}
+  RunBase: {fileID: 11400000, guid: 3e4e5052b62ac254e87df576f8b5c01a, type: 2}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 11400000, guid: 018d282d6a7d6f648b986ec64549d063, type: 2}

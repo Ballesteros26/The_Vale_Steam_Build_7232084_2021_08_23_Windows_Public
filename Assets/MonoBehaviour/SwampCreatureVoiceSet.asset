@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ee01eaac550e252641ccf9e3d7ef85, type: 3}
+  m_Name: SwampCreatureVoiceSet
+  m_EditorClassIdentifier:
+  hitReact: {fileID: 11400000, guid: ca3c74c332b13e645bfb244f0367b55e, type: 2}
+  critReact: {fileID: 11400000, guid: ca3c74c332b13e645bfb244f0367b55e, type: 2}
+  rangedReact: {fileID: 0}
+  death: {fileID: 11400000, guid: bf0dfbcac6121534ca234abb0bc7a476, type: 2}
+  unawareIdle: {fileID: 0}
+  noise: {fileID: 0}
+  search: {fileID: 0}
+  found: {fileID: 0}
+  discover: {fileID: 0}
+  breathingIdle: {fileID: 0}
+  injuredBreathingIdle: {fileID: 0}
+  runningBreathingIdle: {fileID: 0}
+  preAttack: {fileID: 11400000, guid: 31cfdab8c0579ec4cab9080137ef59e8, type: 2}
+  preComboAttack: {fileID: 11400000, guid: 31cfdab8c0579ec4cab9080137ef59e8, type: 2}
+  preSideSwipeAttack: {fileID: 11400000, guid: 31cfdab8c0579ec4cab9080137ef59e8, type: 2}
+  counterAttack: {fileID: 11400000, guid: 31cfdab8c0579ec4cab9080137ef59e8, type: 2}
+  taunt: {fileID: 0}
+  charge: {fileID: 0}
+  chargeAudioLength: 0
+  chargeThrow: {fileID: 0}
+  chargeThrowAudioLength: 0
+  boundaryHit: {fileID: 0}
+  exhausted: {fileID: 0}
+  effort: []
+  heavyWindup: {fileID: 0}
+  heavyAttack: {fileID: 0}
+  fireSwordActivate: []
+  fireWallActivate: []

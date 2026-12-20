@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ee01eaac550e252641ccf9e3d7ef85, type: 3}
+  m_Name: BoarVoiceSet
+  m_EditorClassIdentifier:
+  hitReact: {fileID: 11400000, guid: 3d5f3d02961d9214d920704aaf2ab6aa, type: 2}
+  critReact: {fileID: 11400000, guid: 3d5f3d02961d9214d920704aaf2ab6aa, type: 2}
+  rangedReact: {fileID: 11400000, guid: 3d5f3d02961d9214d920704aaf2ab6aa, type: 2}
+  death: {fileID: 11400000, guid: c4a9321b19ddf9844bcd23e501c13ff0, type: 2}
+  unawareIdle: {fileID: 11400000, guid: f75bb0d51ee05a146a96795686422795, type: 2}
+  noise: {fileID: 11400000, guid: 32b3ca9a0e47477469135f9ab5f1b38f, type: 2}
+  search: {fileID: 11400000, guid: 6291fa2d707e4884b95b7407bd5ed185, type: 2}
+  found: {fileID: 11400000, guid: 6291fa2d707e4884b95b7407bd5ed185, type: 2}
+  discover: {fileID: 11400000, guid: 6291fa2d707e4884b95b7407bd5ed185, type: 2}
+  breathingIdle: {fileID: 11400000, guid: 16080e5d26ded5244a28ace8dc168de7, type: 2}
+  injuredBreathingIdle: {fileID: 11400000, guid: 16080e5d26ded5244a28ace8dc168de7, type: 2}
+  runningBreathingIdle: {fileID: 11400000, guid: 6291fa2d707e4884b95b7407bd5ed185, type: 2}
+  preAttack: {fileID: 11400000, guid: 5b7651c3bbdf7764ca63484a50c9a150, type: 2}
+  preComboAttack: {fileID: 11400000, guid: 5b7651c3bbdf7764ca63484a50c9a150, type: 2}
+  preSideSwipeAttack: {fileID: 11400000, guid: 5b7651c3bbdf7764ca63484a50c9a150, type: 2}
+  counterAttack: {fileID: 11400000, guid: 5b7651c3bbdf7764ca63484a50c9a150, type: 2}
+  taunt: {fileID: 0}
+  charge: {fileID: 11400000, guid: cfe07efae0a0e8d49ad55882b3b31af8, type: 2}
+  chargeAudioLength: 2.412
+  chargeThrow: {fileID: 0}
+  chargeThrowAudioLength: 0
+  boundaryHit: {fileID: 0}
+  exhausted: {fileID: 0}
+  effort: []
+  heavyWindup: {fileID: 0}
+  heavyAttack: {fileID: 0}
+  fireSwordActivate: []
+  fireWallActivate: []

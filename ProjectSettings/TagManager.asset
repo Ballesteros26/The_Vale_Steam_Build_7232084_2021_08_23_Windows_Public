@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - VirtualRoom
+  - SFXTarget
+  - GameManager
+  - OuterBox
+  - ExtendedSoundManager
+  - CombatMessage
+  - PlayerSword
+  - AudioLibrary
+  - Body
+  - Shield
+  - EnemySword
+  - EnemyManager
+  - SoundSource
+  - DebugCanvas
+  - SceneSelectionMenu
+  - Fire
+  - Wall
+  - EnemyMessage
+  - BowAndArrow
+  - Uncle
+  - UncleTutAudio
+  - LeftSpace
+  - FrontLeftSpace
+  - FrontSpace
+  - FrontRightSpace
+  - RightSpace
+  - TutorialManager
+  - SoundSpace
+  - DemoVO
+  - TrappedMan
+  - Companion
+  - Boar
+  - HRTFControls
+  - Animal
+  - SafeZone
+  - DangerZone
+  - Horse
+  - Catcher
+  - RailObject
+  - MasterVolumeControl
+  - AudioManager
+  - PlayerManager
+  - EventManager
+  - Listener
+  - Cane
+  - GameplayManager
+  - Trigger
+  - RealSpaceVirtualRoom
+  - Sphere
+  - SceneController
+  - Tavern
+  - Blacksmith
+  - MusicManager
+  - PlayerSpawnPoint
+  - CoinPile
+  - EmptyWayPoint
+  - EmptyWayPointsController
+  - PlayerStartLocation
+  - Shepherd
+  - Shepard
+  - MeleeWaypoints
+  - Ferryman
+  - Fishstall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - RS3D_Audio
+  - RS3D_Occluders
+  - RS3D_VirtualRoom
+  - Wall
+  - Trigger
+  - SceneOnly
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: MainMenuUI
+    uniqueID: 4240322803
+    locked: 0

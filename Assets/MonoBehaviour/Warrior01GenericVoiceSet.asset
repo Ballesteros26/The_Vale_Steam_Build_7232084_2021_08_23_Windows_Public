@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ee01eaac550e252641ccf9e3d7ef85, type: 3}
+  m_Name: Warrior01GenericVoiceSet
+  m_EditorClassIdentifier:
+  hitReact: {fileID: 11400000, guid: be303b13c069fc048b6d30181af9979a, type: 2}
+  critReact: {fileID: 11400000, guid: 757aad385f79e544a9703c622f75d4cc, type: 2}
+  rangedReact: {fileID: 11400000, guid: 6d3451c76ba4ffe4b92c0e2953c800dd, type: 2}
+  death: {fileID: 11400000, guid: 62b34a6f4ae4acc4bb907b1b2ba53194, type: 2}
+  unawareIdle: {fileID: 11400000, guid: 5b6c92cd46d320f47abb01657ddda9b8, type: 2}
+  noise: {fileID: 11400000, guid: e2bdbadd85b806f4db4523118f0adfdd, type: 2}
+  search: {fileID: 11400000, guid: 6d3451c76ba4ffe4b92c0e2953c800dd, type: 2}
+  found: {fileID: 11400000, guid: e2bdbadd85b806f4db4523118f0adfdd, type: 2}
+  discover: {fileID: 11400000, guid: e2bdbadd85b806f4db4523118f0adfdd, type: 2}
+  breathingIdle: {fileID: 11400000, guid: 36b74137b258d694d98748473184d6c3, type: 2}
+  injuredBreathingIdle: {fileID: 11400000, guid: 7988c952906024f4c926f64c9abec886, type: 2}
+  runningBreathingIdle: {fileID: 11400000, guid: 36b74137b258d694d98748473184d6c3, type: 2}
+  preAttack: {fileID: 11400000, guid: 7575d28f028920c49960e25bfa3a2456, type: 2}
+  preComboAttack: {fileID: 11400000, guid: e6d1ceb349af4954e955634b4fb5d7d2, type: 2}
+  preSideSwipeAttack: {fileID: 11400000, guid: e6d1ceb349af4954e955634b4fb5d7d2, type: 2}
+  counterAttack: {fileID: 11400000, guid: e6d1ceb349af4954e955634b4fb5d7d2, type: 2}
+  taunt: {fileID: 11400000, guid: e2bdbadd85b806f4db4523118f0adfdd, type: 2}
+  charge: {fileID: 11400000, guid: b1a20b27dc560174bbcb1f19b2c62a89, type: 2}
+  chargeAudioLength: 3.8
+  chargeThrow: {fileID: 11400000, guid: a3d2900474d21a241b67d7ca72cc821a, type: 2}
+  chargeThrowAudioLength: 0.6
+  boundaryHit: {fileID: 0}
+  exhausted: {fileID: 0}
+  effort: []
+  heavyWindup: {fileID: 0}
+  heavyAttack: {fileID: 0}
+  fireSwordActivate: []
+  fireWallActivate: []

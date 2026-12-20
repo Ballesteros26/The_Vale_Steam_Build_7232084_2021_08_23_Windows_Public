@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2074b9356f52a003672dfac039e6cb83, type: 3}
+  m_Name: CoinTable
+  m_EditorClassIdentifier:
+  _zero: {fileID: 11400000, guid: 420e6e5a35c9c624da6da65da22afeb8, type: 2}
+  _tens:
+  - Value: 0
+    Sound: {fileID: 11400000, guid: 53f8497290799bc4da4808bdceaf76a7, type: 2}
+  - Value: 5
+    Sound: {fileID: 11400000, guid: 8a1b4cdcfd030e5439bc66584b8d52b5, type: 2}
+  - Value: 10
+    Sound: {fileID: 11400000, guid: 521e20c3712f1fe4a9515da231a8c543, type: 2}
+  - Value: 15
+    Sound: {fileID: 11400000, guid: c62d904e8c788274c88a8eee9c2e8b5e, type: 2}
+  - Value: 20
+    Sound: {fileID: 11400000, guid: 062c76b3bfc15e94a9c07a046ff35eb3, type: 2}
+  - Value: 25
+    Sound: {fileID: 11400000, guid: 63052bb439fd39a448bf67d360e88015, type: 2}
+  - Value: 30
+    Sound: {fileID: 11400000, guid: 5299f235433d3464791cafc3ac9fa485, type: 2}
+  - Value: 35
+    Sound: {fileID: 11400000, guid: d73f70aea2e5295499994d808a1ca690, type: 2}
+  - Value: 40
+    Sound: {fileID: 11400000, guid: b9a893c2b7e4660429e687c34868866b, type: 2}
+  - Value: 45
+    Sound: {fileID: 11400000, guid: 17d96573bb22b994c9d0c08cbd5540f4, type: 2}
+  - Value: 50
+    Sound: {fileID: 11400000, guid: 87c42651e03405546ae495905fd60ce9, type: 2}
+  - Value: 55
+    Sound: {fileID: 11400000, guid: b1062b4cdb855ca42a5560ef809adbed, type: 2}
+  - Value: 60
+    Sound: {fileID: 11400000, guid: 53a864fda969af64395d8781e1716119, type: 2}
+  - Value: 65
+    Sound: {fileID: 11400000, guid: bbdffbc8538bf4940be708897ff12f85, type: 2}
+  - Value: 70
+    Sound: {fileID: 11400000, guid: 4ac00d3e42a404b4fa38771f9adb56fd, type: 2}
+  - Value: 75
+    Sound: {fileID: 11400000, guid: f104b0b7ddc19d144b7bc16f61478f63, type: 2}
+  - Value: 80
+    Sound: {fileID: 11400000, guid: 04ba71350a18e274daf276d7bd4e2402, type: 2}
+  - Value: 85
+    Sound: {fileID: 11400000, guid: fd46d30cd511e2746ba1e9667c98757d, type: 2}
+  - Value: 90
+    Sound: {fileID: 11400000, guid: b349b4bb78710dc42b49761727c4f2e7, type: 2}
+  - Value: 95
+    Sound: {fileID: 11400000, guid: 795ed4291e5009f4ca7fa0a3f4ce6e99, type: 2}
+  - Value: 100
+    Sound: {fileID: 11400000, guid: 6bddfd23db0d0254a8ae6a7a93d0739b, type: 2}
+  _hundreds:
+  - Value: 1
+    Sound: {fileID: 11400000, guid: 367557549ad25be4f95cffa4eb887001, type: 2}
+  - Value: 2
+    Sound: {fileID: 11400000, guid: a8fd4be55bc2492468c1bcd4a64ab86a, type: 2}
+  - Value: 3
+    Sound: {fileID: 11400000, guid: b9e09c86fdcf55a45b285214e8b695ed, type: 2}
+  - Value: 4
+    Sound: {fileID: 11400000, guid: 8d01640e71e96964b9c5607a45543f26, type: 2}
+  - Value: 5
+    Sound: {fileID: 11400000, guid: cf0598dbff4baa640aac3f0143387d75, type: 2}
+  - Value: 6
+    Sound: {fileID: 11400000, guid: 7e4ae92857c4e4746b64e21a4432200d, type: 2}
+  - Value: 7
+    Sound: {fileID: 11400000, guid: 7acc09520c732b14199553d0efa3963f, type: 2}
+  - Value: 8
+    Sound: {fileID: 11400000, guid: 2540336c9d9d43344bf91597f89aa32d, type: 2}
+  - Value: 9
+    Sound: {fileID: 11400000, guid: 49917a634119b914faeddd356962cde5, type: 2}
+  _thousands:
+  - Value: 1
+    Sound: {fileID: 11400000, guid: 79bbe30e3dcfac94b8eb007ac1787f27, type: 2}

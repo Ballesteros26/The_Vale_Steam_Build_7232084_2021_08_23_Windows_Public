@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3375ced2d6f8c534297c4e992e14a2b9, type: 3}
+  m_Name: Weapon_Sword_Training_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text: []
+    Audio: []
+  _itemStatDescriptions: []
+  _cost: 0
+  baseDamage: 0
+  critMultiplier: 0
+  critChanceModifier: 0
+  guardBreakChance: 0
+  heavyBaseDamage: 0
+  heavyCritMultiplier: 0
+  heavyCritChanceModifier: 0
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Category: 1
+  draw: {fileID: 11400000, guid: 0be7dd3bc47a4a84d93ad8b8c1ec5727, type: 2}
+  sheath: {fileID: 11400000, guid: 6edc49fcbc2493247bd90dfb4644f6d7, type: 2}
+  parry: {fileID: 11400000, guid: 9d6ee64454723b044b6d6a01ced8254a, type: 2}
+  fireParry: {fileID: 0}
+  heavyCharged: {fileID: 11400000, guid: 32421069728cc3d44acef08ecbedd1e0, type: 2}
+  guardBroken: {fileID: 11400000, guid: ec1dbcba2e43bdc42ba3c41b80090b97, type: 2}
+  drops:
+  - {fileID: 11400000, guid: 25f3f1d4744d5b442bfb91e3b8c2ee43, type: 2}
+  - {fileID: 11400000, guid: baed975f30e9e304e8ff228c9d6ed7f7, type: 2}
+  - {fileID: 11400000, guid: 3cf758ce5178e1d4687f61b762f3e725, type: 2}
+  - {fileID: 11400000, guid: 01d82494d50b8d443aad341766df45c1, type: 2}
+  - {fileID: 11400000, guid: 25f3f1d4744d5b442bfb91e3b8c2ee43, type: 2}
+  guardBrokeSpeedModifier: 0.9
+  staminaCost: 0.3
+  swingCooldown: 0
+  staminaThresholds:
+  - 0
+  - 0.5
+  - 0.7
+  - 1
+  swing:
+  - {fileID: 11400000, guid: 2a6aa1ea70364824ca03d752f5a5f1ba, type: 2}
+  - {fileID: 11400000, guid: ba284f6474e8b884c970417fdd730717, type: 2}
+  - {fileID: 11400000, guid: b826373054eb660438b2ee856cd7baef, type: 2}
+  - {fileID: 11400000, guid: b826373054eb660438b2ee856cd7baef, type: 2}
+  swingDuration:
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9

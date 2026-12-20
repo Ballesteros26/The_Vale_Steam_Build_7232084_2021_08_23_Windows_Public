@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a629c750bf5da06513c1196ecf6c4c8, type: 3}
+  m_Name: Horse_Movement
+  m_EditorClassIdentifier:
+  lightWalks:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Walks:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Runs:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Turns: []
+  Deaths:
+  - {fileID: 11400000, guid: 618c5f6ff35cfe84b8f8762cec9fa09a, type: 2}
+  - {fileID: 11400000, guid: 93e79b8cdd6e4224a8c74b0d7bc6c700, type: 2}
+  - {fileID: 11400000, guid: 8b529dc16d08f6645bef5d3b5a39e8cb, type: 2}
+  - {fileID: 11400000, guid: acd235867244af24eab7441857acf956, type: 2}
+  - {fileID: 11400000, guid: 020933e51c39bed408101e0f9c36b3de, type: 2}
+  HitWalls: []

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec96c15398798886c3565888bee154c2, type: 3}
+  m_Name: Pig
+  m_EditorClassIdentifier:
+  idle: {fileID: 11400000, guid: 4e443b96d1b7b954592ef3cc18ebcaa7, type: 2}
+  move: {fileID: 11400000, guid: f10d65d47dbbe4a4887afe5a5ad690b3, type: 2}
+  hitReact: {fileID: 0}
+  death: {fileID: 11400000, guid: 4e894b00872b2c347966beea438641ce, type: 2}
+  alerted: {fileID: 11400000, guid: 2ce00faec5e6b2144b7fd25fcb21d611, type: 2}
+  runOff: {fileID: 11400000, guid: c4c5939f1be8b784a81e53590d029015, type: 2}
+  arrowHit: {fileID: 11400000, guid: def8f5969209cfd46ba8bf3b9f6126fb, type: 2}

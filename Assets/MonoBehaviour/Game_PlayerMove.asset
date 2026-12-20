@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1472958050, guid: a7c8ed169960a6d09f38393641221f85, type: 3}
+  m_Name: Game/PlayerMove
+  m_EditorClassIdentifier:
+  m_Asset: {fileID: 11400000, guid: d7fba61fdf28cb34b9219e9ae29684fe, type: 2}
+  m_ActionId: 8c80eb32-3ad9-4edb-b0eb-c46c30a230f4

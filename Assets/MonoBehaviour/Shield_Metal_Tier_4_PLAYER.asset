@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4e5e284900008349567ee28b6a119bc, type: 3}
+  m_Name: Shield_Metal_Tier_4_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - metal shield
+    Audio:
+    - {fileID: 11400000, guid: 292f7f2ba6dfd6747bd7d54bb84c9cb4, type: 2}
+  _itemStatDescriptions:
+  - Text:
+    - 'Item Quality:'
+    - Tier 4 Shield
+    Audio:
+    - {fileID: 11400000, guid: 1acdc5282d41f8d4eb647e59d21fc6fb, type: 2}
+    - {fileID: 11400000, guid: 4030a9bd4fe792a4a9b0ef66707ba07c, type: 2}
+  - Text:
+    - 'guard break chance reduction:'
+    - 45%
+    Audio:
+    - {fileID: 11400000, guid: a828823b55b88fc40b5ffd5a4c3e50e3, type: 2}
+    - {fileID: 11400000, guid: 0093bced42af6d6408760d83acfc3ddb, type: 2}
+  - Text:
+    - 'guard break damage reduction:'
+    - 30%
+    Audio:
+    - {fileID: 11400000, guid: 4992d6becef0deb47a0c0bbaf16cf186, type: 2}
+    - {fileID: 11400000, guid: 75e3914dbd598ae44af5018f6a9e1aee, type: 2}
+  - Text:
+    - 'Block Speed:'
+    - fast
+    Audio:
+    - {fileID: 11400000, guid: 916e390de5b459c4fb3092fe7fd9ef31, type: 2}
+    - {fileID: 11400000, guid: 6e9e4397ff082884b96e8494f8922f55, type: 2}
+  - Text:
+    - 'Coin Value:'
+    - 70 copper
+    Audio:
+    - {fileID: 11400000, guid: 6d0007a6c224d274db2cf08f98fffe6c, type: 2}
+    - {fileID: 11400000, guid: 4ac00d3e42a404b4fa38771f9adb56fd, type: 2}
+  _cost: 70
+  ChipDamageReduction: 1
+  Unusable: 0
+  SwingCooldownModifier: 0.1
+  GuardBreakReduction: 0.45
+  RaiseShield: {fileID: 11400000, guid: fd355d7e0b54e0b45a6c8c19daa1e8ee, type: 2}
+  LowerShield: {fileID: 11400000, guid: 10c9e84262873134cb7e049e32ac8320, type: 2}
+  DropShield: {fileID: 11400000, guid: 987939fc62b921343854a4b355b8e66b, type: 2}
+  MeleeImpacts:
+  - {fileID: 11400000, guid: eeca5efe13f80824181a7085b2671e3d, type: 2}
+  - {fileID: 11400000, guid: c83706fa93488514597604538c05b973, type: 2}
+  - {fileID: 11400000, guid: c83706fa93488514597604538c05b973, type: 2}
+  - {fileID: 11400000, guid: 6e9a3e528355cd44b9dfbf47761f7fcf, type: 2}
+  - {fileID: 11400000, guid: 23abd2bad649b0747af53304e70e0a2c, type: 2}
+  - {fileID: 11400000, guid: 5b3e1123a8a364f49a905cafd3679600, type: 2}
+  RangedImpact: {fileID: 11400000, guid: b045b5a973e469d4f81a7d6ea97b7bd2, type: 2}
+  FireImpact: {fileID: 11400000, guid: 8c84c77c70f566943b00725015357940, type: 2}
+  GuardBreak: {fileID: 11400000, guid: ad189d283ebf18f43a06958805bfaa70, type: 2}

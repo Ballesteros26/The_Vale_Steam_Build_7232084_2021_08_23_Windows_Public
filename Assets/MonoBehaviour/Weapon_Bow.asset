@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad91da9b1d12efb66f4cac0935c6125e, type: 3}
+  m_Name: Weapon_Bow
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 15
+  baseDamage: 2
+  critMultiplier: 3
+  critChanceModifier: 0.2
+  guardBreakChance: 0
+  heavyBaseDamage: 1
+  heavyCritMultiplier: 3
+  heavyCritChanceModifier: 0
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Speed: 10
+  Lifetime: 4
+  Draw: {fileID: 11400000, guid: 9ba9cde629a476846b5386dbb146c217, type: 2}
+  Fire: {fileID: 11400000, guid: 3d0c3b7fdcbe0254f8c99984f3bed535, type: 2}
+  Flight: {fileID: 11400000, guid: c4d76857b28ff4c4191fda06b9ec2182, type: 2}
+  Nock: {fileID: 11400000, guid: 254c20048aaf45946a3f0c8fba254a1b, type: 2}
+  Cancel: {fileID: 11400000, guid: c5521f7e62ac34f43a1d49e15f7b9d12, type: 2}

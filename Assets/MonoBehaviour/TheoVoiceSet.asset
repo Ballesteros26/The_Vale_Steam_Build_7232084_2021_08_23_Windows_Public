@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ee01eaac550e252641ccf9e3d7ef85, type: 3}
+  m_Name: TheoVoiceSet
+  m_EditorClassIdentifier:
+  hitReact: {fileID: 11400000, guid: 621c6db7f1fd3f24da60a8d4700325ae, type: 2}
+  critReact: {fileID: 11400000, guid: 857aba606b026d64794e2ab663dd5a28, type: 2}
+  rangedReact: {fileID: 0}
+  death: {fileID: 0}
+  unawareIdle: {fileID: 11400000, guid: a5db67bea4c330340a7487cb09a3e43e, type: 2}
+  noise: {fileID: 0}
+  search: {fileID: 0}
+  found: {fileID: 0}
+  discover: {fileID: 0}
+  breathingIdle: {fileID: 11400000, guid: a5db67bea4c330340a7487cb09a3e43e, type: 2}
+  injuredBreathingIdle: {fileID: 11400000, guid: a5db67bea4c330340a7487cb09a3e43e, type: 2}
+  runningBreathingIdle: {fileID: 0}
+  preAttack: {fileID: 11400000, guid: 6ccaf36e7384ffa489cc40943c209f2f, type: 2}
+  preComboAttack: {fileID: 11400000, guid: 01ed8c6ad7249cb4bb0809675ad4585b, type: 2}
+  preSideSwipeAttack: {fileID: 11400000, guid: 01ed8c6ad7249cb4bb0809675ad4585b, type: 2}
+  counterAttack: {fileID: 11400000, guid: 01ed8c6ad7249cb4bb0809675ad4585b, type: 2}
+  taunt: {fileID: 0}
+  charge: {fileID: 0}
+  chargeAudioLength: 0
+  chargeThrow: {fileID: 0}
+  chargeThrowAudioLength: 0
+  boundaryHit: {fileID: 0}
+  exhausted: {fileID: 0}
+  effort: []
+  heavyWindup: {fileID: 0}
+  heavyAttack: {fileID: 0}
+  fireSwordActivate: []
+  fireWallActivate: []

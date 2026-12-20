@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad91da9b1d12efb66f4cac0935c6125e, type: 3}
+  m_Name: Weapon_FireBall_Shaman
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 15
+  baseDamage: 3
+  critMultiplier: 3
+  critChanceModifier: 1
+  guardBreakChance: 0
+  heavyBaseDamage: 3
+  heavyCritMultiplier: 3
+  heavyCritChanceModifier: 1
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 11400000, guid: 976d6d8e58cf21d48bef1bc30ffce259, type: 2}
+  fireWeaponImpact: {fileID: 11400000, guid: 976d6d8e58cf21d48bef1bc30ffce259, type: 2}
+  Speed: 6
+  Lifetime: 6
+  Draw: {fileID: 11400000, guid: 2355e532be5a3fc48ae2fcbd9ec64dc9, type: 2}
+  Fire: {fileID: 11400000, guid: a9b37ed804ed2514290235ba51d964a6, type: 2}
+  Flight: {fileID: 11400000, guid: 8efa74bb74639314bb512ae0ff134d01, type: 2}
+  Nock: {fileID: 0}
+  Cancel: {fileID: 0}

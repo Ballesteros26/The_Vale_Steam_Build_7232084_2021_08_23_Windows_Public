@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf59f23c43021de5ebd00cb0377b73, type: 3}
+  m_Name: Weapon_Hammer_General
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  baseDamage: 3
+  critMultiplier: 3
+  critChanceModifier: 0.6
+  guardBreakChance: 0.9
+  heavyBaseDamage: 3
+  heavyCritMultiplier: 4
+  heavyCritChanceModifier: 0.8
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Category: 1
+  draw: {fileID: 11400000, guid: f3963ee9217c020489892a0535266f54, type: 2}
+  sheath: {fileID: 11400000, guid: ef8c5a4ad0b4e094093181fe127a4598, type: 2}
+  parry: {fileID: 11400000, guid: 63b130369dcb6e64d909b94644b12c93, type: 2}
+  fireParry: {fileID: 11400000, guid: 0a65bcf86864cd14484211cfedc40281, type: 2}
+  heavyCharged: {fileID: 0}
+  guardBroken: {fileID: 11400000, guid: c5782e8b0ca25a047aa8114d1b58b1d2, type: 2}
+  drops:
+  - {fileID: 11400000, guid: 0101c636023843b4bb949c0c7fe0132f, type: 2}
+  - {fileID: 11400000, guid: 7fe2662767313b44ca8b1f5b1ad084b5, type: 2}
+  - {fileID: 11400000, guid: d400ef0e90412424f80d7a85b47c3753, type: 2}
+  - {fileID: 11400000, guid: ac596dcd54b95034489889471a167485, type: 2}
+  - {fileID: 11400000, guid: 0101c636023843b4bb949c0c7fe0132f, type: 2}
+  guardBrokeSpeedModifier: 0.9
+  _swingDurations:
+  - 1.4
+  - 1
+  - 0.8
+  _swingSounds:
+  - {fileID: 11400000, guid: c96d7d3dc8f13914dbe0297282b8581e, type: 2}
+  - {fileID: 11400000, guid: 40dc06c80e961844ab7fae38f572ac19, type: 2}
+  - {fileID: 0}
+  _heavyAttacks: 010000

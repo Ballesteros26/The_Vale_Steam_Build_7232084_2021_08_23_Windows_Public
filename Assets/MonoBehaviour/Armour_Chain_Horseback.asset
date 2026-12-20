@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Chain_Horseback
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 100
+  takeCriticalChance: 0.15
+  takeHeavyCriticalChance: 0.15
+  DamageReductions: 010000000000000001000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: 52276f8e055976d4d9d41dff1e4d5252, type: 2}
+  - {fileID: 11400000, guid: 52276f8e055976d4d9d41dff1e4d5252, type: 2}
+  - {fileID: 11400000, guid: d5437cbd8b037e04880026761dc81845, type: 2}
+  - {fileID: 11400000, guid: d5437cbd8b037e04880026761dc81845, type: 2}
+  - {fileID: 11400000, guid: 52276f8e055976d4d9d41dff1e4d5252, type: 2}
+  - {fileID: 11400000, guid: 52276f8e055976d4d9d41dff1e4d5252, type: 2}
+  rangedImpact: {fileID: 11400000, guid: 19761d86d21ff824a9b936a756f61095, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  - {fileID: 11400000, guid: 2f914c29883c136449a91844acafcfb0, type: 2}
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 407d970861855a0489a08899712e7af8, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 26840c7c11ff7e6408c5a3a01a6094ca, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 917954a37cfe2bb47a31ee7748937e8a, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 917954a37cfe2bb47a31ee7748937e8a, type: 2}
+  idle: {fileID: 11400000, guid: 72d1dfcff21923145b32059d9285ae60, type: 2}
+  death: {fileID: 11400000, guid: 770b9157e10c42243ae9b2d6168f3c04, type: 2}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 0}
+  WalkBase: {fileID: 0}
+  RunBase: {fileID: 0}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 0}

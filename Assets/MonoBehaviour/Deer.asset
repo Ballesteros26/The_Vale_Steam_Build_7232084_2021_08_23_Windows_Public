@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec96c15398798886c3565888bee154c2, type: 3}
+  m_Name: Deer
+  m_EditorClassIdentifier:
+  idle: {fileID: 11400000, guid: f10d65d47dbbe4a4887afe5a5ad690b3, type: 2}
+  move: {fileID: 11400000, guid: 097fe99c8e9dfe345a2b18c244f76516, type: 2}
+  hitReact: {fileID: 11400000, guid: 966a8f374b0792440afaf35e69ae0063, type: 2}
+  death: {fileID: 11400000, guid: b4a9830186d00304aa68fce1a17921a5, type: 2}
+  alerted: {fileID: 11400000, guid: b1b44dfe90699544b8790c6a2fe6d2b0, type: 2}
+  runOff: {fileID: 11400000, guid: 1f5dc9ebecc3687409d611a14d5d18b5, type: 2}
+  arrowHit: {fileID: 11400000, guid: def8f5969209cfd46ba8bf3b9f6126fb, type: 2}

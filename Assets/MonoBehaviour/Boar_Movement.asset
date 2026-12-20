@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a629c750bf5da06513c1196ecf6c4c8, type: 3}
+  m_Name: Boar_Movement
+  m_EditorClassIdentifier:
+  lightWalks:
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  Walks:
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  Runs:
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  - {fileID: 11400000, guid: f47d7d139eb3ab44aa414ed0ba8f8df9, type: 2}
+  Turns: []
+  Deaths:
+  - {fileID: 11400000, guid: b232572495046b246baea2c49f69b4e3, type: 2}
+  - {fileID: 11400000, guid: b232572495046b246baea2c49f69b4e3, type: 2}
+  - {fileID: 11400000, guid: b232572495046b246baea2c49f69b4e3, type: 2}
+  - {fileID: 11400000, guid: b232572495046b246baea2c49f69b4e3, type: 2}
+  - {fileID: 11400000, guid: b232572495046b246baea2c49f69b4e3, type: 2}
+  HitWalls: []

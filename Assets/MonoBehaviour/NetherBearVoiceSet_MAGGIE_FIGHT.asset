@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9ee01eaac550e252641ccf9e3d7ef85, type: 3}
+  m_Name: NetherBearVoiceSet_MAGGIE_FIGHT
+  m_EditorClassIdentifier:
+  hitReact: {fileID: 11400000, guid: cef406ecaa398e846ac02e6978992629, type: 2}
+  critReact: {fileID: 11400000, guid: 54161b32cdf31fc42bfb29b2e47f1f24, type: 2}
+  rangedReact: {fileID: 11400000, guid: 54161b32cdf31fc42bfb29b2e47f1f24, type: 2}
+  death: {fileID: 11400000, guid: 876cc240926fbbb41a413209cb8060c1, type: 2}
+  unawareIdle: {fileID: 11400000, guid: 0e0404645e3faa84fb0ab4e9093fd5e8, type: 2}
+  noise: {fileID: 11400000, guid: 6796e19f2dc0c444792de8674e2b4ebd, type: 2}
+  search: {fileID: 11400000, guid: 6796e19f2dc0c444792de8674e2b4ebd, type: 2}
+  found: {fileID: 11400000, guid: 0b62006f7f5435449ae062a2d2f677f5, type: 2}
+  discover: {fileID: 11400000, guid: 0b62006f7f5435449ae062a2d2f677f5, type: 2}
+  breathingIdle: {fileID: 11400000, guid: 0e0404645e3faa84fb0ab4e9093fd5e8, type: 2}
+  injuredBreathingIdle: {fileID: 11400000, guid: 0e0404645e3faa84fb0ab4e9093fd5e8, type: 2}
+  runningBreathingIdle: {fileID: 11400000, guid: 0e0404645e3faa84fb0ab4e9093fd5e8, type: 2}
+  preAttack: {fileID: 11400000, guid: 0b62006f7f5435449ae062a2d2f677f5, type: 2}
+  preComboAttack: {fileID: 11400000, guid: 7fe2434a451d37946b03a36619c285a4, type: 2}
+  preSideSwipeAttack: {fileID: 11400000, guid: 0b62006f7f5435449ae062a2d2f677f5, type: 2}
+  counterAttack: {fileID: 11400000, guid: 7fe2434a451d37946b03a36619c285a4, type: 2}
+  taunt: {fileID: 11400000, guid: 159e9db42cfead747a1bc25bae113996, type: 2}
+  charge: {fileID: 11400000, guid: 0b62006f7f5435449ae062a2d2f677f5, type: 2}
+  chargeAudioLength: 3
+  chargeThrow: {fileID: 0}
+  chargeThrowAudioLength: 0
+  boundaryHit: {fileID: 0}
+  exhausted: {fileID: 0}
+  effort: []
+  heavyWindup: {fileID: 0}
+  heavyAttack: {fileID: 0}
+  fireSwordActivate: []
+  fireWallActivate: []

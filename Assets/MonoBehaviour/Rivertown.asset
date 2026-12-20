@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91032ce05ad6e17a379fc0156196bf07, type: 3}
+  m_Name: Rivertown
+  m_EditorClassIdentifier:
+  _travelIntroExchanges:
+  - Flag: {fileID: 0}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: af52ee53e5ffa094d879e34e0488cb5c, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: c2c5453987e637849a9eedd1174fa1bc, type: 2}
+      soundSource: 4
+  _travelGateFlag: {fileID: 11400000, guid: ba5888e8aede78448a38fd4885c6c364, type: 2}
+  _travelSuccess:
+  - soundEvent: {fileID: 11400000, guid: 5fc4ba19a5eeafd4f949a2679381734d, type: 2}
+    soundSource: 1
+  _travelFailExchanges:
+  - Flag: {fileID: 11400000, guid: 2a9c91ff2caef8e4890c0e49e78a02f6, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: d5ca52d9781a06344b7326e59c6963ca, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: 01f3848319defae4f81ba7f390a1574d, type: 2}
+      soundSource: 4
+  - Flag: {fileID: 11400000, guid: f7028f1e437f7a4428034d3a025dfbea, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: d5ca52d9781a06344b7326e59c6963ca, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: 01f3848319defae4f81ba7f390a1574d, type: 2}
+      soundSource: 4
+  - Flag: {fileID: 11400000, guid: 32060812b40e8d14f87763f85ea711c4, type: 2}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: d5ca52d9781a06344b7326e59c6963ca, type: 2}
+      soundSource: 4
+    - soundEvent: {fileID: 11400000, guid: d9b88e7412415bc40885db9925ea2897, type: 2}
+      soundSource: 4
+  - Flag: {fileID: 0}
+    Exchange:
+    - soundEvent: {fileID: 11400000, guid: d5ca52d9781a06344b7326e59c6963ca, type: 2}
+      soundSource: 4
+  _hubSceneName: CH03_03_hub_rivertown
+  _travelSceneName: CH03_05_cine_oldwoman

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Plate_flee
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 100
+  takeCriticalChance: 0
+  takeHeavyCriticalChance: 0
+  DamageReductions: 010000000100000001000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: b46a7b1a304142f4087410724d55242a, type: 2}
+  - {fileID: 11400000, guid: b46a7b1a304142f4087410724d55242a, type: 2}
+  - {fileID: 11400000, guid: 8ccc4efbf71d18a4382043c720012ef0, type: 2}
+  - {fileID: 11400000, guid: 8ccc4efbf71d18a4382043c720012ef0, type: 2}
+  - {fileID: 11400000, guid: b46a7b1a304142f4087410724d55242a, type: 2}
+  - {fileID: 11400000, guid: b46a7b1a304142f4087410724d55242a, type: 2}
+  rangedImpact: {fileID: 11400000, guid: 1c2b2c6644419564bbaae22983448c94, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  - {fileID: 11400000, guid: 2f914c29883c136449a91844acafcfb0, type: 2}
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  critModifierRanged: {fileID: 11400000, guid: 407d970861855a0489a08899712e7af8, type: 2}
+  fastPreAttack: {fileID: 11400000, guid: 678a798d023d5894886e66c39d405d84, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 6804d1fe95545994a94b44ce0abf4ee2, type: 2}
+  sideSwipePreAttack: {fileID: 0}
+  idle: {fileID: 11400000, guid: efb1546d4eef4424ebf66f17367af609, type: 2}
+  death: {fileID: 11400000, guid: 6ec364317b51b294d8a7e301dbbc0ef5, type: 2}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 11400000, guid: 7107c58455984c64388638d7206b70b2, type: 2}
+  WalkBase: {fileID: 11400000, guid: 84448853411ec5947a0cc90be43987a0, type: 2}
+  RunBase: {fileID: 11400000, guid: 61432010c003c144296923d83aeaa8b9, type: 2}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 11400000, guid: 6ec364317b51b294d8a7e301dbbc0ef5, type: 2}

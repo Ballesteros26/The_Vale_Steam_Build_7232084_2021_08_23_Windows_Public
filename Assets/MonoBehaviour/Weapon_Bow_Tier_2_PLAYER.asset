@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a5152cc41549349f9f3bac251ebcb16, type: 3}
+  m_Name: Weapon_Bow_Tier_2_PLAYER
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - military bow
+    Audio:
+    - {fileID: 11400000, guid: 8a4fd0ca1c02b5f43af9960589964887, type: 2}
+  _itemStatDescriptions:
+  - Text:
+    - 'Item Quality:'
+    - Tier 2 Bow
+    Audio:
+    - {fileID: 11400000, guid: 1acdc5282d41f8d4eb647e59d21fc6fb, type: 2}
+    - {fileID: 11400000, guid: 139c2993210274740b42bf5ee3b22899, type: 2}
+  - Text:
+    - 'crit chance bonus:'
+    - 40%
+    Audio:
+    - {fileID: 11400000, guid: 8d18672eb4115594680b86516804ad66, type: 2}
+    - {fileID: 11400000, guid: 6fcae163272bac14b80046da08bd5ec7, type: 2}
+  - Text:
+    - 'crit damage multiplier:'
+    - 4
+    Audio:
+    - {fileID: 11400000, guid: c35465d8f258df24084207f367a4f925, type: 2}
+    - {fileID: 11400000, guid: 86721bac1a31d9645a6f20e2d7606313, type: 2}
+  - Text:
+    - 'reload speed:'
+    - med
+    Audio:
+    - {fileID: 11400000, guid: 443a158a5148a264cb242c4ed488ed69, type: 2}
+    - {fileID: 11400000, guid: 6fd5c0f9af5d83a4d8d1e71ff365965f, type: 2}
+  - Text:
+    - 'Coin Value:'
+    - 40 copper
+    Audio:
+    - {fileID: 11400000, guid: 6d0007a6c224d274db2cf08f98fffe6c, type: 2}
+    - {fileID: 11400000, guid: b9a893c2b7e4660429e687c34868866b, type: 2}
+  _cost: 40
+  baseDamage: 3
+  critMultiplier: 4
+  critChanceModifier: 0.4
+  guardBreakChance: 0
+  heavyBaseDamage: 3
+  heavyCritMultiplier: 4
+  heavyCritChanceModifier: 0
+  heavyStaminaDrainRate: 0.5
+  fireEffectImpact: {fileID: 0}
+  fireWeaponImpact: {fileID: 0}
+  Speed: 20
+  Lifetime: 3
+  Draw: {fileID: 11400000, guid: 76584ae241fd1d5469ace3fa3a400489, type: 2}
+  Fire: {fileID: 11400000, guid: b93d1c14dae3bb84c83e954360ee26f5, type: 2}
+  Flight: {fileID: 11400000, guid: a73e1aef80dcf4f4f97d6ec78b289473, type: 2}
+  Nock: {fileID: 11400000, guid: 254c20048aaf45946a3f0c8fba254a1b, type: 2}
+  Cancel: {fileID: 11400000, guid: c5521f7e62ac34f43a1d49e15f7b9d12, type: 2}
+  ReloadTime: 1.1
+  DrawThreshold: 1.7

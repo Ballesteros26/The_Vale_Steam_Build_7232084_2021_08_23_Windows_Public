@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a629c750bf5da06513c1196ecf6c4c8, type: 3}
+  m_Name: Wolf_Movement
+  m_EditorClassIdentifier:
+  lightWalks:
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: c0bdeea369bf4da4181cb2edb348ba1c, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  Walks:
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: c0bdeea369bf4da4181cb2edb348ba1c, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  - {fileID: 11400000, guid: 48157618af159a54e8fa52120480ea2d, type: 2}
+  Runs:
+  - {fileID: 11400000, guid: a17f089370dce524d827bf34fe3cccf2, type: 2}
+  - {fileID: 11400000, guid: a17f089370dce524d827bf34fe3cccf2, type: 2}
+  - {fileID: 11400000, guid: a17f089370dce524d827bf34fe3cccf2, type: 2}
+  - {fileID: 11400000, guid: a17f089370dce524d827bf34fe3cccf2, type: 2}
+  - {fileID: 11400000, guid: a17f089370dce524d827bf34fe3cccf2, type: 2}
+  Turns: []
+  Deaths:
+  - {fileID: 11400000, guid: fdac172a6b8e68441a331fcb3944b52c, type: 2}
+  - {fileID: 11400000, guid: fdac172a6b8e68441a331fcb3944b52c, type: 2}
+  - {fileID: 11400000, guid: 8b529dc16d08f6645bef5d3b5a39e8cb, type: 2}
+  - {fileID: 11400000, guid: fdac172a6b8e68441a331fcb3944b52c, type: 2}
+  - {fileID: 11400000, guid: fdac172a6b8e68441a331fcb3944b52c, type: 2}
+  HitWalls: []

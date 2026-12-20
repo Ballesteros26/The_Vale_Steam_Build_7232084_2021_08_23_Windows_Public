@@ -1,0 +1,326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Init.unity
+    guid: c51eaabcd0685c640985379fbccceb7e
+  - enabled: 1
+    path: Assets/Scenes/MENUS/SelectionScreen.unity
+    guid: 50df8807cba319c4185a667f37bf222f
+  - enabled: 1
+    path: Assets/Scenes/MENUS/Credits.unity
+    guid: 99b253337b9a6214c847f657f60da7c1
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_01_intro.unity
+    guid: 04794b2e0c372ba48b6a3967055dcd83
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_02_tutorial_basics.unity
+    guid: 6d114494c7aa927428174deef0396e13
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_05_combat_wolves.unity
+    guid: e985345b43195ba4e98be6b71583da84
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_06_cine_shepherd_intro.unity
+    guid: 485f7d324be9a9d4b9dfe2a751ea7c54
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_07_tutorial_swing_timing.unity
+    guid: 388ec2b6095ee614392fa7d5ab7b3ce4
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_08_combat_warriors.unity
+    guid: 38beab46a4f77fe4aa78c73853d945a2
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_09_cine_camp.unity
+    guid: cd4ede4c114165746a9bb13600db9565
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_10_tutorial_shield.unity
+    guid: 10598b798b0c37b4caa66a107910fc90
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 01/CH1_11_action_camp.unity
+    guid: 81b263470de2da34785f0ba8b53ceed9
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_01_village_PART01.unity
+    guid: 349324c23b217994f9c0da09606f255a
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_02_village_PART02.unity
+    guid: 37c2debd748ecad4d9af54170952ce0f
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_03a_quest_cave.unity
+    guid: e1bb5a9ae11134d479c102af70db1d57
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_03b_quest_trappers.unity
+    guid: d15085daa6f1af44b8908550095e7b0d
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_03c_quest_rats.unity
+    guid: ab2d7afb2a9530d4bbb4cd7a6dde3b72
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_03d_quest_honey.unity
+    guid: 82a655c1d639ee5468119a2cc0dcd881
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_04_cine_camp.unity
+    guid: 04942309da7aa7d478165572e43db94d
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_04b_tutorial_hunting.unity
+    guid: 46ec017e82aa4114a96779efadc94550
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_05_action_hunting.unity
+    guid: 519e5bc534168dc45af36bafca5a0779
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_06_combat_ambush.unity
+    guid: 870f2b723ee05d84b944320c613ea090
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_06_tutorial_heavy.unity
+    guid: b088caa7827d5144e8d47f1cf2d4f60a
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_06a_combat_wolves.unity
+    guid: a98359e21c1dae2499b5a33d2755afb3
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_07_action_fire.unity
+    guid: 7ef0473ee75e18b42921167a42e3ad22
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_08_combat_rescue.unity
+    guid: df5c2eb7da841dc409b52f84a233a262
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_09_cine_reward.unity
+    guid: 045d749f46931df48bbe53f5b3a57462
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 02/CH02_10_tutorial_combos.unity
+    guid: 7ac1af490779e574a9f8280393ce3db8
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_01_cine_gorge.unity
+    guid: 42eb929b5f9b01a49a407f3937ab1625
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_02_combat_ferry.unity
+    guid: f71f304f036c7fc4b9c15249f0dfefe6
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_03_hub_rivertown.unity
+    guid: 1c5b6866700c7cb42933a3131f68b3b0
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_03_hunting.unity
+    guid: d6e1b017ae1ded3448a495b94ebe507e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04a_quest_save_son.unity
+    guid: f03649e14127f3644b435cd17d8a313a
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04a_quest_save_son_SisterEnd.unity
+    guid: f6f90e8690fb45b4997559e61a9a3097
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04a_quest_save_son_UncleEnd.unity
+    guid: f57350757add85144989a0a93ebe5094
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04b_quest_swamp_thing.unity
+    guid: b237aa4d6b0945b47a51dc39789fe460
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04c_quest_sting.unity
+    guid: 439f64867d4dbc9469f775db2f3fcc8c
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04d_quest_iron_choice.unity
+    guid: d5770c040c3d2134ea373776a8647556
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04d_quest_iron_blood.unity
+    guid: 2faafc63b3bc22242ab1e4edcc49fb1c
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04d_quest_iron_cart.unity
+    guid: 1f1be8bb8df501445935924c6fb8fabd
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_04e_quest_horse.unity
+    guid: 02e2f91118df2cf48be141d267e9a002
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_05_cine_oldwoman.unity
+    guid: 800b38afc92260c4baca5c8655858124
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_06_action_chase.unity
+    guid: 178430520c2b9f74a9a82a8d4a49a9d6
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_07_cine_hovel.unity
+    guid: a83065898c2b15b4599713f3048b68e8
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_08_choice.unity
+    guid: 834fc3c510aebb04db50952c96518ec9
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_08a_combat_neather_bear.unity
+    guid: bc6cbac807190f84e9db04cc9a002eda
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_08b_combat_bandits.unity
+    guid: 1ef83690d8da67d41b0d7f562144e817
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_09_cine_twins.unity
+    guid: 0c68ec6e335c62648bba20538b5c2cb7
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_09a_tutorial_sheild_break.unity
+    guid: 0fa293e40401cb24fab62722982a1dae
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 03/CH03_10_combat_clansman.unity
+    guid: 8c6ee1a4880528a45848a4550e0834eb
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_01_cine_hubby.unity
+    guid: 3470879febe8b4343a44ac28f0d4d95e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_02_hub_mountain.unity
+    guid: 5d1f338a206c5fa4a878c506d33ef47e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03a_quest_temple_intro.unity
+    guid: 2d6be1c32cc971e48b0431487404963e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03a_quest_temple.unity
+    guid: 8432061d8b7cd8d4ea9a2aff2e75900a
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03b_quest_orchard.unity
+    guid: 4140e73873d1a2941ae1117048f953df
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03c_quest_lake_intro.unity
+    guid: d52491c78c4cd1e43b6e3e7c4439b1a9
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03c_quest_lake.unity
+    guid: 38c4e626702203442b9758a7407eba43
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03d_quest_camp.unity
+    guid: 15fb35bfed5502c4d96c4041b616cd2e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03d_tutorial_fire_sword.unity
+    guid: 988151be7cb9dc64b9aba967d36b6957
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03e_quest_escort_INTRO.unity
+    guid: 5059f873d65adc741ac93ab834807089
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03e_quest_escort.unity
+    guid: b7250d861aabd5a43a0d3005346e3f74
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03e_quest_escort_OUTRO.unity
+    guid: d700bc9abb853eb45ac5643bf285d450
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03f_quest_mine.unity
+    guid: a9538c1f4ac32244ab945134355fb852
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03f_tutorial_fire_shield.unity
+    guid: c470d6ce7fb4eb4408949267a785d31f
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_03_GATE_vision.unity
+    guid: 21434417c929016439a12bb594611440
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_04_path_choice.unity
+    guid: e13de0011b98ea64a992877b3cca4cbe
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_04b_magic_tutorial_ridge.unity
+    guid: 22175f6d7063e2b4bb58c8ca3720ae27
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_04a_magic_tutorial_road.unity
+    guid: be12adeda6e18244ea0cf6c5b0698ac5
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_05_cine_reveal.unity
+    guid: acceda362eb87a840a3804208fcc9147
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_06_vision.unity
+    guid: fc7a252a4b5628c43b7f05301d22589b
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 04/CH04_06_action_bridge.unity
+    guid: 352c8cf8c2e9b8042b1bf6204b82ecdb
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_01_cine_greely.unity
+    guid: b57f9f22befb44642a8ded660dc0ce7c
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_02_hub_greely.unity
+    guid: 9cc7b3171190f9143b1d3094f083f7ba
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_02_hunting.unity
+    guid: 5ff1c0073cd7da446913320f4236631f
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_03a_quest_treasure.unity
+    guid: 55e82aa96cd2b2743a6565636397019d
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_03c_quest_sister.unity
+    guid: 10d52ffbf580dc3428c7f09b52ac0b85
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_03e_quest_baker.unity
+    guid: b4a4ef745c50b894f935e864e1b06ce7
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_03f_quest_townrelic.unity
+    guid: d3043752b5941d7408e380c2349a2e1c
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_03g_quest_freebird.unity
+    guid: 7bdf22a5472cb754eb765a67838a5bb9
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_04_path_choice.unity
+    guid: 3f41044954b9cb944a0aa375f96fc40f
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_05a_path_road.unity
+    guid: bb697fe3882bf624db2d4c6c6434ede7
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_05b_path_woods.unity
+    guid: 6020ab4b17acc4d4082d4265304b8501
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_05c_path_road_dog.unity
+    guid: f0295fa6355c5374eb83048f70dd3494
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 05/CH05_06_darkwood.unity
+    guid: ba1283050556d1141ad2f27599e4db24
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_01_cine_crossroads.unity
+    guid: 24c72d92d2cb55f46a3a8154391837d8
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_02_hub_somershire.unity
+    guid: 5eaf0589609116343ac39131e80106b8
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_03_combat_stores.unity
+    guid: 8c346fbe7718f134a8c4ce29fbc915d4
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_04_cine_gate.unity
+    guid: 95ff21ef960dfb7429af889a45eb88d3
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_05_combat_shaman.unity
+    guid: 45ee789da5fe7644b902caecf3aac60e
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 06/CH06_06_sneak.unity
+    guid: 83f6c7868042309429f283b7dbb43034
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 07/CH07_01_combat_battle.unity
+    guid: 3deee9f5cde47594aab59f7f9ba62298
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 07/CH07_02_cine_promise.unity
+    guid: 8189338024f7d1a40aca86b62575c264
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 07/CH07_04_prize.unity
+    guid: 95f6ac13c0b3cf942854463a8e8b42a0
+  - enabled: 1
+    path: Assets/Scenes/CHAPTER 07/CH07_05_cine_finale.unity
+    guid: 70aa7e812d63571448c63f05b27c62a9
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_sword.unity
+    guid: 0ff0d68af95695c4ebb6eee80ae88694
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_shield.unity
+    guid: f0e74ef6f14ca1148ae7babde619e9a0
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_heavy.unity
+    guid: 37f30699d36e0254789e2aa13134e9a9
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_hunting.unity
+    guid: 73e6ee02b5a4d64409610f053d21a786
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_combos.unity
+    guid: 1676182324f92d148bbad8261addd9e2
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_shield_break.unity
+    guid: 30bac30ec4dc73345840013d4623241a
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_fire_shield.unity
+    guid: b3da70d3aa278f84fb6f8173e635cf46
+  - enabled: 1
+    path: Assets/Scenes/TUTORIALS/TUTORIAL_flaming_weapon.unity
+    guid: fcadf6951012b4545bc9b4985709d60b
+  - enabled: 1
+    path: Assets/Scenes/DEMO SCENES/Player_Equipment_DEMO.unity
+    guid: 812a99c3140127648a8fa22ee1a60096
+  - enabled: 1
+    path: Assets/Scenes/DEMO SCENES/Magic_DEMO.unity
+    guid: 64a80e5e29bc65948b336be77671353d
+  - enabled: 1
+    path: Assets/Scenes/DEMO SCENES/Swamp_DEMO.unity
+    guid: 5606c3210cdd8bf4f872f57fbe507c6b
+  - enabled: 1
+    path: Assets/Scenes/DEMO SCENES/Open_Combat_DEMO.unity
+    guid: 1535c14644994054bb9940b0386931bb
+  m_configObjects: {}

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_Floating
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  takeCriticalChance: 0.3
+  takeHeavyCriticalChance: 0.3
+  DamageReductions: 000000000000000000000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: 2f78309e5c1b53b4a90ab8b99f8b7939, type: 2}
+  - {fileID: 11400000, guid: 2f78309e5c1b53b4a90ab8b99f8b7939, type: 2}
+  - {fileID: 11400000, guid: 074eda944d707df41862d251fa2a66a9, type: 2}
+  - {fileID: 11400000, guid: 074eda944d707df41862d251fa2a66a9, type: 2}
+  - {fileID: 11400000, guid: 2f78309e5c1b53b4a90ab8b99f8b7939, type: 2}
+  - {fileID: 11400000, guid: 2f78309e5c1b53b4a90ab8b99f8b7939, type: 2}
+  rangedImpact: {fileID: 11400000, guid: 2f78309e5c1b53b4a90ab8b99f8b7939, type: 2}
+  CritModifiers:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  critModifierRanged: {fileID: 0}
+  fastPreAttack: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  slowPreAttack: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  sideSwipePreAttack: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  idle: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  death: {fileID: 11400000, guid: 82d463f2e91e134469c3371023fe88d3, type: 2}
+  changePosition: {fileID: 11400000, guid: 22cb9bc424f847c41aa29aa1b2058b8a, type: 2}
+  lightWalkBase: {fileID: 0}
+  WalkBase: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  RunBase: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 11400000, guid: 7fdd90fc69648dc4aaed11a1c37fa3f1, type: 2}

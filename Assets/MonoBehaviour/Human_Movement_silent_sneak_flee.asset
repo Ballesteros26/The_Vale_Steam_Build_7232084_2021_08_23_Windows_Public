@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a629c750bf5da06513c1196ecf6c4c8, type: 3}
+  m_Name: Human_Movement_silent_sneak_flee
+  m_EditorClassIdentifier:
+  lightWalks:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Walks:
+  - {fileID: 11400000, guid: b3e047d1558da0e44b80f49ab97562dd, type: 2}
+  - {fileID: 11400000, guid: f47c984323042e349a0551b724b58bae, type: 2}
+  - {fileID: 11400000, guid: 40fd872eb5d1c6d4fac47461ae8bba12, type: 2}
+  - {fileID: 11400000, guid: bb47226cf6a0dff44b30a000a35d15f6, type: 2}
+  - {fileID: 11400000, guid: ca2d5dcf01c486d45b09af45eacc25bb, type: 2}
+  Runs:
+  - {fileID: 11400000, guid: ba78f53abe3da24409bb888abc378f2b, type: 2}
+  - {fileID: 11400000, guid: de4f9ced00cd9bb439290b7596435613, type: 2}
+  - {fileID: 11400000, guid: d400ef0e90412424f80d7a85b47c3753, type: 2}
+  - {fileID: 11400000, guid: ac596dcd54b95034489889471a167485, type: 2}
+  - {fileID: 11400000, guid: 086278401fc05c74aaed05d024bff318, type: 2}
+  Turns: []
+  Deaths:
+  - {fileID: 11400000, guid: b0664b2f49bb14347ae247122209010f, type: 2}
+  - {fileID: 11400000, guid: e50fb134f85b18249bc31f6a04c45a99, type: 2}
+  - {fileID: 11400000, guid: 4f5a3553dbcc5f74baa1cbaf30ea23db, type: 2}
+  - {fileID: 11400000, guid: 915b614d3a5b21e46a1cfacb54f71364, type: 2}
+  - {fileID: 11400000, guid: 020933e51c39bed408101e0f9c36b3de, type: 2}
+  HitWalls: []

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3337ea56ec629df39f136cf6e4e4422, type: 3}
+  m_Name: Armour_SwampCreatureUnderwater
+  m_EditorClassIdentifier:
+  _itemDescription:
+    Text:
+    - 
+    - 
+    Audio:
+    - {fileID: 0}
+    - {fileID: 0}
+  _itemStatDescriptions: []
+  _cost: 0
+  takeCriticalChance: 0.25
+  takeHeavyCriticalChance: 0.25
+  DamageReductions: 000000000000000000000000
+  NoiseRadius: 0
+  staminaModifier: 1
+  swingDurationModifier: 1
+  MeleeImpacts:
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  - {fileID: 11400000, guid: 141b095e7f48e4e49ba48b7f8bcddfbb, type: 2}
+  - {fileID: 11400000, guid: 3f46bdc349b2f81469b5278151c22406, type: 2}
+  - {fileID: 11400000, guid: 3f46bdc349b2f81469b5278151c22406, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  rangedImpact: {fileID: 11400000, guid: c5754ac36bc098b4c93310f10bf628d0, type: 2}
+  CritModifiers:
+  - {fileID: 11400000, guid: ff4366897045c1843b458f4f1fd95f66, type: 2}
+  - {fileID: 11400000, guid: 2f914c29883c136449a91844acafcfb0, type: 2}
+  - {fileID: 0}
+  critModifierRanged: {fileID: 11400000, guid: 407d970861855a0489a08899712e7af8, type: 2}
+  fastPreAttack: {fileID: 0}
+  slowPreAttack: {fileID: 0}
+  sideSwipePreAttack: {fileID: 0}
+  idle: {fileID: 0}
+  death: {fileID: 0}
+  changePosition: {fileID: 0}
+  lightWalkBase: {fileID: 0}
+  WalkBase: {fileID: 0}
+  RunBase: {fileID: 0}
+  TurnBase: {fileID: 0}
+  Escape: {fileID: 0}
