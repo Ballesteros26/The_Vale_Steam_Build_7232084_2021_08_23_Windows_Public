@@ -1,0 +1,2949 @@
+{
+  "sections": [
+    {
+      "magic": [
+        66,
+        75,
+        72,
+        68
+      ],
+      "size": 28,
+      "body": {
+        "BKHD": {
+          "version": 135,
+          "bank_id": 1686395553,
+          "language_fnv_hash": 684519430,
+          "wem_alignment": 16,
+          "project_id": 8228,
+          "padding": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "magic": [
+        72,
+        73,
+        82,
+        67
+      ],
+      "size": 1992,
+      "body": {
+        "HIRC": {
+          "object_count": 55,
+          "objects": [
+            {
+              "body_type": 14,
+              "size": 165,
+              "id": {
+                "Hash": 223171764
+              },
+              "body": {
+                "Attenuation": {
+                  "is_cone_enabled": 0,
+                  "cone_params": {
+                    "inside_degrees": 0.0,
+                    "outside_degrees": 0.0,
+                    "outside_volume": 0.0,
+                    "low_pass": 0.0,
+                    "high_pass": 0.0
+                  },
+                  "curves_to_use": [
+                    0,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1
+                  ],
+                  "curve_count": 2,
+                  "curves": [
+                    {
+                      "curve_scaling": "DB",
+                      "point_count": 6,
+                      "points": [
+                        {
+                          "from": 0.0,
+                          "to": 0.0,
+                          "interpolation": "Constant"
+                        },
+                        {
+                          "from": 1.0,
+                          "to": 0.0,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 3.78151,
+                          "to": -0.31454885,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 9.87948,
+                          "to": -0.59090894,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 19.55863,
+                          "to": -0.8458131,
+                          "interpolation": "Sine"
+                        },
+                        {
+                          "from": 30.0,
+                          "to": -1.0,
+                          "interpolation": "Linear"
+                        }
+                      ]
+                    },
+                    {
+                      "curve_scaling": "DB",
+                      "point_count": 6,
+                      "points": [
+                        {
+                          "from": 0.0,
+                          "to": -0.93162394,
+                          "interpolation": "Linear"
+                        },
+                        {
+                          "from": 1.07159,
+                          "to": -0.9283224,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 3.87148,
+                          "to": -0.46219853,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 9.68652,
+                          "to": -0.44385633,
+                          "interpolation": "Exp1"
+                        },
+                        {
+                          "from": 18.6038,
+                          "to": -0.6325104,
+                          "interpolation": "Linear"
+                        },
+                        {
+                          "from": 30.0,
+                          "to": -1.0,
+                          "interpolation": "Linear"
+                        }
+                      ]
+                    }
+                  ],
+                  "initial_rtpc": {
+                    "count": 0,
+                    "rtpcs": []
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 14,
+              "size": 117,
+              "id": {
+                "Hash": 319758500
+              },
+              "body": {
+                "Attenuation": {
+                  "is_cone_enabled": 0,
+                  "cone_params": {
+                    "inside_degrees": 0.0,
+                    "outside_degrees": 0.0,
+                    "outside_volume": 0.0,
+                    "low_pass": 0.0,
+                    "high_pass": 0.0
+                  },
+                  "curves_to_use": [
+                    0,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1
+                  ],
+                  "curve_count": 2,
+                  "curves": [
+                    {
+                      "curve_scaling": "DB",
+                      "point_count": 3,
+                      "points": [
+                        {
+                          "from": 0.0,
+                          "to": 0.0,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 4.44643,
+                          "to": -0.26527807,
+                          "interpolation": "Log1"
+                        },
+                        {
+                          "from": 35.0,
+                          "to": -1.0,
+                          "interpolation": "Linear"
+                        }
+                      ]
+                    },
+                    {
+                      "curve_scaling": "DB",
+                      "point_count": 5,
+                      "points": [
+                        {
+                          "from": 0.0,
+                          "to": -0.90370375,
+                          "interpolation": "Constant"
+                        },
+                        {
+                          "from": 0.56104,
+                          "to": -0.90370375,
+                          "interpolation": "SCurve"
+                        },
+                        {
+                          "from": 8.06039,
+                          "to": -0.40061757,
+                          "interpolation": "SineRecip"
+                        },
+                        {
+                          "from": 17.5,
+                          "to": -0.52846056,
+                          "interpolation": "Linear"
+                        },
+                        {
+                          "from": 35.0,
+                          "to": -1.0,
+                          "interpolation": "Linear"
+                        }
+                      ]
+                    }
+                  ],
+                  "initial_rtpc": {
+                    "count": 0,
+                    "rtpcs": []
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 76341623
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 594283283,
+                      "in_memory_media_size": 7553,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 156953462
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 747756659,
+                      "in_memory_media_size": 6660,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 198469121
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 904572818,
+                      "in_memory_media_size": 12385,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 286068578
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 906291146,
+                      "in_memory_media_size": 4582,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 776679305
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 816837073,
+                      "in_memory_media_size": 7681,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 844717393
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 421313107,
+                      "in_memory_media_size": 11848,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 961185855
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 312424107,
+                      "in_memory_media_size": 50574,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 1051737670
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 957536733,
+                      "in_memory_media_size": 17837,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 965705863,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 7,
+              "size": 76,
+              "id": {
+                "Hash": 965705863
+              },
+              "body": {
+                "ActorMixer": {
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 4192863686,
+                    "direct_parent_id": 0,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [
+                        {
+                          "AttenuationID": 319758500
+                        }
+                      ],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": true,
+                      "override_parent": true,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": true,
+                      "three_dimensional_spatialization_mode": "PositionOnly",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 2,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  },
+                  "children": {
+                    "count": 8,
+                    "items": [
+                      76341623,
+                      156953462,
+                      198469121,
+                      286068578,
+                      776679305,
+                      844717393,
+                      961185855,
+                      1051737670
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 90031944
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 855343763,
+                      "in_memory_media_size": 61723,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 135699262
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 82256490,
+                      "in_memory_media_size": 48687,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 258853956
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 867850896,
+                      "in_memory_media_size": 52495,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 461606992
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 824615688,
+                      "in_memory_media_size": 23382,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 489886473
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 599299752,
+                      "in_memory_media_size": 14972,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 584362076
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 255191203,
+                      "in_memory_media_size": 36841,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 721737435
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 45592058,
+                      "in_memory_media_size": 28628,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 850423123
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 165960612,
+                      "in_memory_media_size": 10764,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 2,
+              "size": 48,
+              "id": {
+                "Hash": 1005000796
+              },
+              "body": {
+                "Sound": {
+                  "bank_source_data": {
+                    "plugin": "VORBIS",
+                    "source_type": "Embedded",
+                    "media_information": {
+                      "source_id": 271727467,
+                      "in_memory_media_size": 19308,
+                      "source_flags": 1
+                    },
+                    "params_size": 0,
+                    "params": ""
+                  },
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 0,
+                    "direct_parent_id": 1019917722,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": false,
+                      "override_parent": false,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": false,
+                      "three_dimensional_spatialization_mode": "None",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 0,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 7,
+              "size": 80,
+              "id": {
+                "Hash": 1019917722
+              },
+              "body": {
+                "ActorMixer": {
+                  "node_base_params": {
+                    "node_initial_fx_parameters": {
+                      "is_override_parent_fx": 0,
+                      "fx_chunk_count": 0,
+                      "fx_bypass_bits": 0,
+                      "fx_chunks": []
+                    },
+                    "override_attachment_params": 0,
+                    "override_bus_id": 2251006699,
+                    "direct_parent_id": 0,
+                    "unknown_flags": 0,
+                    "node_initial_params": {
+                      "prop_initial_values": [
+                        {
+                          "AttenuationID": 223171764
+                        }
+                      ],
+                      "prop_ranged_modifiers": {
+                        "count": 0,
+                        "entries": []
+                      }
+                    },
+                    "positioning_params": {
+                      "unk1": false,
+                      "three_dimensional_position_type": "Emitter",
+                      "speaker_panning_type": "DirectSpeakerAssignment",
+                      "listener_relative_routing": true,
+                      "override_parent": true,
+                      "unk2": false,
+                      "enable_diffraction": false,
+                      "hold_listener_orientation": false,
+                      "hold_emitter_position_and_orientation": false,
+                      "enable_attenuation": true,
+                      "three_dimensional_spatialization_mode": "PositionOnly",
+                      "path_mode": "StepSequence",
+                      "transition_time": 0,
+                      "vertex_count": 0,
+                      "vertices": [],
+                      "path_list_item_count": 0,
+                      "path_list_item_offsets": [],
+                      "three_dimensional_automation_params": []
+                    },
+                    "aux_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "override_reflections_aux_bus": false,
+                      "has_aux": false,
+                      "override_user_aux_sends": false,
+                      "unk4": 2,
+                      "aux1": 0,
+                      "aux2": 0,
+                      "aux3": 0,
+                      "aux4": 0,
+                      "reflections_aux_bus": 0
+                    },
+                    "adv_settings_params": {
+                      "unk1": false,
+                      "unk2": false,
+                      "unk3": false,
+                      "is_virtual_voices_opt_override_parent": false,
+                      "ignore_parent_maximum_instances": false,
+                      "unk4": false,
+                      "use_virtual_behavior": false,
+                      "kill_newest": false,
+                      "virtual_queue_behavior": "PlayFromElapsedTime",
+                      "max_instance_count": 0,
+                      "below_threshold_behavior": "ContinueToPlay",
+                      "unk5": false,
+                      "unk6": false,
+                      "unk7": false,
+                      "unk8": false,
+                      "enable_envelope": false,
+                      "normalize_loudness": false,
+                      "override_analysis": false,
+                      "override_hdr_envelope": false
+                    },
+                    "state_chunk": {
+                      "state_property_count": 0,
+                      "state_property_info": [],
+                      "state_group_count": 0,
+                      "state_group_chunks": []
+                    },
+                    "initial_rtpc": {
+                      "count": 0,
+                      "rtpcs": []
+                    }
+                  },
+                  "children": {
+                    "count": 9,
+                    "items": [
+                      90031944,
+                      135699262,
+                      258853956,
+                      461606992,
+                      489886473,
+                      584362076,
+                      721737435,
+                      850423123,
+                      1005000796
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 76384366
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 584362076,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 355890316
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    76384366
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 775855840
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 1005000796,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 739328404
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    775855840
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 271777118
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 135699262,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 1482731588
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    271777118
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 839854271
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 776679305,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 2085487460
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    839854271
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 911052156
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 961185855,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 2188321349
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    911052156
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 312473019
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 1051737670,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 2265782968
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    312473019
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 637460302
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 850423123,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 2334505678
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    637460302
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 232649552
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 198469121,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 2484126442
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    232649552
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 206630174
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 156953462,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3054818620
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    206630174
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 677558161
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 90031944,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3146057050
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    677558161
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 148567648
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 258853956,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3251954278
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    148567648
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 830311424
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 461606992,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3326047435
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    830311424
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 1025825955
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 489886473,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3350547946
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    1025825955
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 650407261
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 844717393,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3826530570
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    650407261
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 716661336
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 286068578,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 3934029256
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    716661336
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 498088875
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 76341623,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 4009675326
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    498088875
+                  ]
+                }
+              }
+            },
+            {
+              "body_type": 3,
+              "size": 18,
+              "id": {
+                "Hash": 903275069
+              },
+              "body": {
+                "Action": {
+                  "action_type": 1027,
+                  "external_id": 721737435,
+                  "is_bus": 0,
+                  "prop_bundle": [],
+                  "ranged_modifiers": {
+                    "count": 0,
+                    "entries": []
+                  },
+                  "params": {
+                    "Play": {
+                      "fade_curve": 4,
+                      "bank_id": 1686395553
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "body_type": 4,
+              "size": 9,
+              "id": {
+                "Hash": 4103073976
+              },
+              "body": {
+                "Event": {
+                  "action_count": 1,
+                  "actions": [
+                    903275069
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
